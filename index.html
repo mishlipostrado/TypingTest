@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Typing Practice</h1>
+
+    <p id="text"></p>
+
+    <input type="text" id="input" placeholder="Start typing here..." autofocus>
+
+    <div class="stats">
+        <div>Time<br><span id="time">0</span>s</div>
+        <div>WPM<br><span id="wpm">0</span></div>
+    </div>
+
+    <div class="controls">
+        <button onclick="nextSentence()">Next</button>
+        <button onclick="resetSet()">Reset</button>
+    </div>
+
+    <p id="setInfo"></p>
+
+    <div class="keyboard">
+        <div class="row">
+            <span>Q</span><span>W</span><span>E</span><span>R</span>
+            <span>T</span><span>Y</span><span>U</span><span>I</span>
+            <span>O</span><span>P</span>
+        </div>
+        <div class="row">
+            <span>A</span><span>S</span><span>D</span><span>F</span>
+            <span>G</span><span>H</span><span>J</span><span>K</span>
+            <span>L</span>
+        </div>
+        <div class="row">
+            <span>Z</span><span>X</span><span>C</span><span>V</span>
+            <span>B</span><span>N</span><span>M</span>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

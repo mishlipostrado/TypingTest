@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e2a38, #2c4954);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 700px;
+    background: #1f2f3a;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+#text {
+    margin: 20px 0;
+    font-size: 20px;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+.correct {
+    color: #4caf50;
+}
+
+.wrong {
+    color: #ff5252;
+}
+
+#input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.stats span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.controls button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #ff9800;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.controls button:hover {
+    background: #e68900;
+}
+
+#setInfo {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.keyboard {
+    margin-top: 20px;
+}
+
+.row {
+    margin: 5px 0;
+}
+
+.keyboard span {
+    display: inline-block;
+    width: 42px;
+    padding: 10px;
+    margin: 4px;
+    background: #ffffff;
+    color: #000;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.1s;
+}
+
+.active {
+    background: #ffeb3b !important;
+    transform: scale(1.1);
+}
