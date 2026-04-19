@@ -10,7 +10,7 @@ body {
 }
 
 .container {
-    width: 700px;
+    width: 800px;
     background: #1f2f3a;
     padding: 25px;
     border-radius: 15px;
@@ -18,7 +18,7 @@ body {
     text-align: center;
 }
 
-h1 {
+h1, h2 {
     margin-bottom: 10px;
 }
 
@@ -27,6 +27,7 @@ h1 {
     font-size: 20px;
     line-height: 1.6;
     letter-spacing: 1px;
+    min-height: 40px;
 }
 
 .correct {
@@ -59,7 +60,11 @@ h1 {
     font-weight: bold;
 }
 
-.controls button {
+.controls {
+    margin-top: 10px;
+}
+
+button {
     padding: 10px 15px;
     margin: 5px;
     border: none;
@@ -71,13 +76,14 @@ h1 {
     transition: 0.2s;
 }
 
-.controls button:hover {
+button:hover {
     background: #e68900;
 }
 
 #setInfo {
     font-size: 13px;
     opacity: 0.8;
+    margin-top: 5px;
 }
 
 .keyboard {
@@ -85,13 +91,17 @@ h1 {
 }
 
 .row {
-    margin: 5px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
 }
 
 .keyboard span {
-    display: inline-block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 42px;
-    padding: 10px;
+    height: 42px;
     margin: 4px;
     background: #ffffff;
     color: #000;
